@@ -40,8 +40,6 @@ O projeto reúne em uma interface mobile recursos úteis para preparação e vis
 
 ## Visão do aplicativo
 
-As capturas abaixo são exibidas em tamanho reduzido propositalmente para representar melhor a experiência mobile do aplicativo.
-
 <table>
   <tr>
     <td align="center" width="33%">
@@ -259,7 +257,7 @@ NavGate/
 │
 ├── scripts/
 │   ├── airports.csv
-│   └── processar_aerodromos.js
+│   └── processar-aerodromos.js
 │
 └── src/
     ├── app/
